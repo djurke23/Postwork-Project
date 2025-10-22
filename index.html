@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=2.0">
+    <title> Real-Time Code Formatter </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="contaianer">
+
+        <header>
+            <h1> Real-Time Code Formatter</h1>
+            <p> Format and collaborate on code in real-time </p>
+        </header>
+
+    <div class="controls">
+
+        <label for="language-select"> Select Language: </label>
+
+        <select id="language-select">
+            <option value="javascript"> JavaScript </option>
+            <option value="python"> Python </option>
+            <option value="java"> Java </option>
+        </select>
+
+        <button id="format-btn"> Format Code </button>
+        <button id="copy-btn"> Copy Code </button>
+    </div>
+
+    <div class="editor-container">
+        <div class="editor-section">
+            <h3> Input Code </h3>
+            <textarea id="input-code" placeholder="Paste your code here..."> </textarea>
+        </div>
+
+        <div class="editor-section">
+            <h3> Formatted Output </h3>
+            <pre id="output-code"> <code></code> </pre>
+        </div>
+    
+    </div>
+
+        <div class="collaboration-info">
+            <p> Session ID: <span id="session-id"> Local Session </span> </p>
+            <p> Active Users: <span id="user-count">1</span></p>
+        </div>
+    
+    </div>
+
+    <script src="script.js"></script>
+ </body>
+</html>
